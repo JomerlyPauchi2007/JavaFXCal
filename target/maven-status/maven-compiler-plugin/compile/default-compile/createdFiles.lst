@@ -1,0 +1,7 @@
+ec\edu\espoch\javafxcal\modelo\objeto\Operacion.class
+module-info.class
+ec\edu\espoch\javafxcal\App.class
+ec\edu\espoch\javafxcal\controlador\modelo\ControladorModelo.class
+ec\edu\espoch\javafxcal\controlador\interfaz\InterfazPrincipalController.class
+ec\edu\espoch\javafxcal\modelo\implementacion\Operaciones.class
+ec\edu\espoch\javafxcal\modelo\interfaz\InterfazOperacion.class

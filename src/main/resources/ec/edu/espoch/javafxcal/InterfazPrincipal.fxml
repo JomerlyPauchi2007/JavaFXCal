@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane id="AnchorPane" prefHeight="480.0" prefWidth="640.0" styleClass="mainFxmlClass" xmlns="http://javafx.com" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ec.edu.espoch.javafxcal.controlador.interfaz.InterfazPrincipalController">
+    <stylesheets>
+        <URL value="@/styles/interfazprincipal.css" />
+    </stylesheets>
+    <children>
+        <StackPane AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+            <VBox alignment="CENTER" maxWidth="420" spacing="24" styleClass="calculator-card">
+                <padding>
+                    <Insets bottom="32" left="32" right="32" top="32" />
+                </padding>
+
+                <VBox alignment="CENTER" spacing="8">
+                    <Label styleClass="title-label" text="Calculadora" />
+                    <Label styleClass="subtitle-label" text="Calculadora de dos números" />
+                    <Label styleClass="description-label" text="Ingresa dos valores para obtener su suma." wrapText="true" />
+                </VBox>
+
+                <VBox spacing="16">
+                    <VBox spacing="8">
+                        <Label styleClass="input-label" text="Primer número" />
+                        <TextField fx:id="Num1" accessibleText="Primer número" onAction="#Sumar" promptText="Ej. 15.5" styleClass="input-field" />
+                    </VBox>
+
+                    <VBox spacing="8">
+                        <Label styleClass="input-label" text="Segundo número" />
+                        <TextField fx:id="Num2" accessibleText="Segundo número" onAction="#Sumar" promptText="Ej. -5.2" styleClass="input-field" />
+                    </VBox>
+                </VBox>
+
+                <HBox alignment="CENTER" spacing="12">
+                    <Button fx:id="Sumar" maxWidth="Infinity" onAction="#Sumar" styleClass="primary-button" text="#Sumar" HBox.hgrow="ALWAYS" />
+                    <Button fx:id="Limpiar" maxWidth="Infinity" onAction="#Limpiar" styleClass="secondary-button" text="#Limpiar" HBox.hgrow="ALWAYS" />
+                </HBox>
+
+                <VBox alignment="CENTER" spacing="12" styleClass="result-container">
+                    <Label styleClass="result-title" text="RESULTADO" />
+                    <Label fx:id="Resultado" maxWidth="Infinity" styleClass="result-value" text="0" wrapText="true" />
+                </VBox>
+
+                <Label fx:id="Mensaje" alignment="CENTER" maxWidth="Infinity" minHeight="20" styleClass="message-label" text="" wrapText="true" />
+            </VBox>
+        </StackPane>
+    </children>
+</AnchorPane>
